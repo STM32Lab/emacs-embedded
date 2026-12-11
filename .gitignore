@@ -1,0 +1,9 @@
+/auto-save-list/
+/custom.el
+/elpa/
+/eln-cache/
+/transient/
+*.elc
+*~
+\#*\#
+.\#*
