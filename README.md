@@ -69,4 +69,4 @@ You can enter `cmake --build --preset nucleo-f103rb` at the `F5` prompt. To offe
 
 ## Credits
 
-Pavel Pys, M.Sc. developed the original configuration. Pavel Pys and ChatGPT prepared this repository version and its documentation.
+Pavel Pys developed the original configuration. Pavel Pys and ChatGPT prepared this repository version and its documentation.
